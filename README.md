@@ -4,6 +4,7 @@
 
 ## 从这里开始
 
+- [用 Blender 和 Three.js 从零做一款狐狸收金币的 3D 网页游戏](docs/狐狸收金币实战/林间寻金-从零制作3D网页游戏.html) 包含从建模到发布的完整步骤，附 [Markdown 原稿](docs/狐狸收金币实战/林间寻金-从零制作3D网页游戏.md) 和 [教学版源码](docs/狐狸收金币实战/fox-lab/README.md)。
 - [离线试玩](demo/林间寻金-试玩.html) 可以直接用桌面浏览器打开。
 - [图文流程指南](docs/Blender-Threejs-流程指南.html) 包含流程图和分步代码讲解。[可编辑原稿](docs/guide.md) 采用扩展 Markdown，配图位于 [docs/overview.png](docs/overview.png)。
 - [小岛源文件](art/Meadow.blend) 可在 Blender 中编辑。运行时使用 [地图](public/models/Meadow.glb) 与 [带动作的狐狸](public/models/Fox.glb)。

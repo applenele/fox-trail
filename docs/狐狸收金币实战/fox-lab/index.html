@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>林间寻金 · 狐狸收金币</title>
+<style>
+  body { margin:0; color:#17463b; font:16px system-ui; background:#bce6dc }
+  canvas { display:block; touch-action:none }
+  header,footer { position:fixed; left:4%; right:4%; text-align:center }
+  header { top:4%; display:flex; justify-content:space-between; font-size:22px }
+  footer { bottom:3%; font-size:14px }
+  button { border:0; padding:8px 18px; border-radius:22px; color:white;
+           background:#195b49; font:inherit; cursor:pointer }
+  a { color:inherit }
+</style>
+<header><strong>林间寻金</strong><output id="score">加载中…</output></header>
+<canvas></canvas>
+<footer>
+  <span id="hint">点击地面或用方向键移动 · 按住 Shift 奔跑</span>
+  <button id="again" hidden>金币收齐了！再玩一次</button><br>
+  <small><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox">Fox</a>
+    · PixelMannen / tomkranis / AsoboStudio / scurest ·
+    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+</footer>
+<script type="module" src="./src/main.js"></script>
+</html>

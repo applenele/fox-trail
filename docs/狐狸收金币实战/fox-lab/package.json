@@ -1,0 +1,13 @@
+{
+  "name": "fox-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "preview": "vite preview",
+    "export:map": ".venv-blender/bin/python tools/export_map.py"
+  },
+  "dependencies": { "three": "file:vendor/three-0.180.0.tgz" },
+  "devDependencies": { "vite": "7.3.8" }
+}
