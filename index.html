@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d7efe8">
+  <title>林间寻金 · Blender × Three.js</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <div><div class="eyebrow">BLENDER <span>×</span> THREE.JS</div><h1>林间寻金</h1></div>
+    <div class="score" aria-live="polite"><i aria-hidden="true"></i><b id="score">0</b> <span id="total">/ 5</span></div>
+    <button id="restart" title="重新开始 (R)">↻ 重来</button>
+  </header>
+  <main>
+    <canvas aria-label="林间小岛。点击金币，或使用方向键和 WASD 移动。"></canvas>
+    <p id="status" role="status">正在载入小岛和狐狸…</p>
+    <section id="win" hidden><div class="eyebrow">TRAIL COMPLETE</div><h2>金币收齐了！</h2><button id="again">再玩一次</button></section>
+  </main>
+  <footer>
+    <div class="modes" aria-label="角色外观"><button id="block" aria-pressed="false">方块原型</button><button id="fox" aria-pressed="true">狐狸模型</button></div>
+    <span class="hint">点击地面移动，或用 <strong>W A S D</strong> / 方向键</span>
+    <button id="about" aria-label="查看操作说明与素材来源">说明与署名</button>
+  </footer>
+  <dialog>
+    <h2>换个外观试试</h2>
+    <p>点击地面或金币，让角色走过去。也可以用方向键或 WASD 移动，按住 Shift 奔跑。收齐全部金币即可通关，按 R 重来。</p>
+    <p>切换「方块原型」和「狐狸模型」时，角色位置与得分保持不变。小岛和金币来自 Blender，移动与计分由 JavaScript 控制。</p>
+    <p>狐狸模型由 PixelMannen 制作，tomkranis 负责骨骼和动画，AsoboStudio 与 scurest 转换为 glTF。模型文件未改动，游戏内调整了显示比例。</p>
+    <p><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox" target="_blank" rel="noopener">Fox 原始资源</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://github.com/mrdoob/three.js/blob/dev/LICENSE" target="_blank" rel="noopener">Three.js MIT</a></p>
+    <form method="dialog"><button>继续游戏</button></form>
+  </dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

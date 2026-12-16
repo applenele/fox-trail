@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.blend[0-9]*
+__pycache__/
+.venv-blender/
+art/generated/
+*.log
